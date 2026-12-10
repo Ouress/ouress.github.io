@@ -1,0 +1,723 @@
+[
+  {
+    "id": 1,
+    "slug": "avery",
+    "owner": "Avery",
+    "nickname": "",
+    "ownerTyped": "Avery",
+    "make": "Ford",
+    "model": "Focus",
+    "trim": "SE",
+    "year": 2012,
+    "carTyped": "Ford Focus 2012 SE",
+    "title": "Ford Focus SE",
+    "miles": 230000,
+    "milesTyped": "230,000",
+    "color": "Blue",
+    "colorListed": true,
+    "paint": "#2f6fb8",
+    "acquired": 2021,
+    "acquiredText": "2021",
+    "story": "The front right wheel is a completely different make and model because I popped my tire listening to 廃墟にいますキャンペーン and I've never been the same it was very scary. I even broke my wrench thing trying to take the wheel off so I had to call a specialist.",
+    "photo": "",
+    "photoThumb": "",
+    "body": "sedan",
+    "modelKey": "focus",
+    "length": 4.53,
+    "details": {
+      "oddWheel": true
+    },
+    "photos": [
+      {
+        "large": "assets/photos/avery-1.jpg",
+        "small": "assets/photos/small/avery-1.jpg"
+      },
+      {
+        "large": "assets/photos/avery-2.jpg",
+        "small": "assets/photos/small/avery-2.jpg"
+      }
+    ],
+    "submitted": "2026-11-24T19:04:57.208Z",
+    "model3d": {
+      "url": "assets/models/avery.glb"
+    }
+  },
+  {
+    "id": 2,
+    "slug": "cyan",
+    "owner": "cyan",
+    "nickname": "",
+    "ownerTyped": "cyan",
+    "make": "Toyota",
+    "model": "Corolla",
+    "trim": "",
+    "year": 2017,
+    "carTyped": "toyota corolla 2017",
+    "title": "Toyota Corolla",
+    "miles": 200000,
+    "milesTyped": "200,000",
+    "color": "Silver",
+    "colorListed": true,
+    "paint": "#b9c0c7",
+    "acquired": 2024,
+    "acquiredText": "2024",
+    "story": "I broke my front bumper hitting a bunch of flexible delineator posts on the highway while driving home sleep deprived at 4am after a party in Maryland. (sleepy driving is bad!)",
+    "photo": "",
+    "photoThumb": "",
+    "body": "sedan",
+    "modelKey": "corolla",
+    "length": 4.6,
+    "details": {},
+    "photos": [],
+    "submitted": "2026-11-24T19:28:32.669Z",
+    "model3d": {
+      "url": "assets/models/cyan.glb"
+    }
+  },
+  {
+    "id": 3,
+    "slug": "michael-saturday",
+    "owner": "Michael",
+    "nickname": "Saturday",
+    "ownerTyped": "Michael (Saturday)",
+    "make": "Mazda",
+    "model": "MX-5 Miata",
+    "trim": "",
+    "year": 2017,
+    "carTyped": "2017 Mazda Miata",
+    "title": "Mazda MX-5 Miata",
+    "miles": 133000,
+    "milesTyped": "133,000",
+    "color": "Gray",
+    "colorListed": true,
+    "paint": "#4a4d52",
+    "acquired": 2022,
+    "acquiredText": "2022",
+    "story": "This is my only car, it's a ND1 Miata RF Club that I bought almost completely stock (aside from a tow hitch that was already installed by the previous owner). This was the exact color and spec I wanted, since it came with the Brembo brakes, front lip/side skirts/rear diffuser appearance pieces, and the BBS wheels from the factory.\n\nSince buying it, I've done the following mods:\n\n- Installed a Goodwin Racing axle-back exhaust\n\n- Replaced the seats. The old seats were cloth and were not heated, but I replaced them with leather seats from a Fiat 124 Spider + added seat heating back into the car by replacing a switch panel + installing a missing fuse.\n\n- Installed MeisterR coilovers + Karcepts swaybar. Dropped the car an inch on all four corners. The alignment I got after lowering is very conservative as I daily this car.\n\n- Sun visor replaced with ND2 part since it's a better/updated design\n\n- CSF radiator installed\n\n- Stainless brake lines\n\n- LED side markers, sequential LED turn indicators, LED interior lights, and LED license plate lights",
+    "photo": "https://drive.google.com/open?id=1SEKti-JcsUWK3bylJkosk4KRqg7el4ND",
+    "photoThumb": "https://drive.google.com/thumbnail?id=1SEKti-JcsUWK3bylJkosk4KRqg7el4ND&sz=w800",
+    "body": "roadster",
+    "modelKey": "miata",
+    "length": 3.9,
+    "details": {
+      "blackRoof": true,
+      "redCalipers": true,
+      "lowered": 0.025,
+      "wheel": {
+        "color": "black",
+        "style": "multi",
+        "spokes": 10
+      }
+    },
+    "photos": [
+      {
+        "large": "assets/photos/michael-saturday-1.jpg",
+        "small": "assets/photos/small/michael-saturday-1.jpg"
+      },
+      {
+        "large": "assets/photos/michael-saturday-2.jpg",
+        "small": "assets/photos/small/michael-saturday-2.jpg"
+      },
+      {
+        "large": "assets/photos/michael-saturday-3.jpg",
+        "small": "assets/photos/small/michael-saturday-3.jpg"
+      }
+    ],
+    "submitted": "2026-11-24T19:35:02.369Z",
+    "model3d": {
+      "url": "assets/models/michael-saturday.glb"
+    }
+  },
+  {
+    "id": 4,
+    "slug": "cxiu",
+    "owner": "cxiu",
+    "nickname": "",
+    "ownerTyped": "cxiu",
+    "make": "Honda",
+    "model": "CR-V",
+    "trim": "",
+    "year": 2018,
+    "carTyped": "2018 Honda CRV",
+    "title": "Honda CR-V",
+    "miles": 80000,
+    "milesTyped": "80,000",
+    "color": "Black",
+    "colorListed": true,
+    "paint": "#1c1f24",
+    "acquired": 2020,
+    "acquiredText": "2020",
+    "story": "I got pulled over twice on two separate occasions on my way to work and on my way back from work",
+    "photo": "",
+    "photoThumb": "",
+    "body": "suv",
+    "modelKey": "crv",
+    "length": 4.6,
+    "details": {},
+    "photos": [],
+    "submitted": "2026-11-24T20:00:44.928Z",
+    "model3d": {
+      "url": "assets/models/cxiu.glb",
+      "credit": {
+        "title": "2022 Honda CR-V",
+        "author": "tonielpro520",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/2022-honda-cr-v-cf55df17d2154cbbb157c2e1b062ac23"
+      }
+    }
+  },
+  {
+    "id": 5,
+    "slug": "jeff-chi",
+    "owner": "Jeff",
+    "nickname": "Chi",
+    "ownerTyped": "Jeff / Chi",
+    "make": "Toyota",
+    "model": "Camry",
+    "trim": "",
+    "year": 2012,
+    "carTyped": "2012 Toyota Camry",
+    "title": "Toyota Camry",
+    "miles": 150000,
+    "milesTyped": "150,000",
+    "color": "Gray",
+    "colorListed": true,
+    "paint": "#8a8e93",
+    "acquired": 2025,
+    "acquiredText": "2025",
+    "story": "This is a car my mom owned for over a decade and I was driven to Elementary School in it. It is now *my* car.",
+    "photo": "",
+    "photoThumb": "",
+    "body": "sedan",
+    "modelKey": "camry",
+    "length": 4.85,
+    "details": {},
+    "photos": [],
+    "submitted": "2026-11-24T20:01:23.079Z"
+  },
+  {
+    "id": 6,
+    "slug": "lucas",
+    "owner": "Lucas",
+    "nickname": "",
+    "ownerTyped": "Lucas",
+    "make": "Hyundai",
+    "model": "Elantra",
+    "trim": "",
+    "year": 2023,
+    "carTyped": "Hyundai Elantra 2023",
+    "title": "Hyundai Elantra",
+    "miles": 40000,
+    "milesTyped": "40,000",
+    "color": "Blue",
+    "colorListed": true,
+    "paint": "#2c4f8f",
+    "acquired": 2023,
+    "acquiredText": "2023",
+    "story": "I got 3 flat tires in 4 weeks.",
+    "photo": "",
+    "photoThumb": "",
+    "body": "sedan",
+    "modelKey": "elantra",
+    "length": 4.7,
+    "details": {},
+    "photos": [
+      {
+        "large": "assets/photos/lucas-1.jpg",
+        "small": "assets/photos/small/lucas-1.jpg"
+      }
+    ],
+    "submitted": "2026-11-24T20:34:39.506Z",
+    "model3d": {
+      "url": "assets/models/lucas.glb",
+      "credit": {
+        "title": "2024 Hyundai Elantra (inaccurate)",
+        "author": "Ddiaz Design",
+        "license": "CC-BY-NC-SA-4.0",
+        "source": "https://sketchfab.com/3d-models/2024-hyundai-elantra-inaccurate-0d680e6dd8e941c4a657c66d8be3a46f"
+      }
+    }
+  },
+  {
+    "id": 7,
+    "slug": "kibb",
+    "owner": "Kibb",
+    "nickname": "",
+    "ownerTyped": "Kibb",
+    "make": "Infiniti",
+    "model": "Q50",
+    "trim": "Premium",
+    "year": 2014,
+    "carTyped": "Infiniti Q50 Premium 2014",
+    "title": "Infiniti Q50 Premium",
+    "miles": 109000,
+    "milesTyped": "109,000",
+    "color": "Black",
+    "colorListed": true,
+    "paint": "#1c1f24",
+    "acquired": 2024,
+    "acquiredText": "2024",
+    "story": "I got my car when it was around 91000 miles, and I've taken a road trip to Ohio with it.",
+    "photo": "https://drive.google.com/open?id=1PJy1cJvvVySxLJ3PytezyuzpWvh44KDG",
+    "photoThumb": "https://drive.google.com/thumbnail?id=1PJy1cJvvVySxLJ3PytezyuzpWvh44KDG&sz=w800",
+    "body": "sport",
+    "modelKey": "q50",
+    "length": 4.8,
+    "details": {},
+    "photos": [
+      {
+        "large": "assets/photos/kibb-1.jpg",
+        "small": "assets/photos/small/kibb-1.jpg"
+      }
+    ],
+    "submitted": "2026-11-24T21:48:46.903Z",
+    "model3d": {
+      "url": "assets/models/kibb.glb",
+      "credit": {
+        "title": "2021 Infiniti Q50 3.0t Luxe (inaccurate)",
+        "author": "Ddiaz Design",
+        "license": "CC-BY-NC-SA-4.0",
+        "source": "https://sketchfab.com/3d-models/2021-infiniti-q50-30t-luxe-inaccurate-1cdb2e0f25d944d69b56c980b8b4b146"
+      }
+    }
+  },
+  {
+    "id": 8,
+    "slug": "yuhan",
+    "owner": "Yuhan",
+    "nickname": "",
+    "ownerTyped": "Yuhan",
+    "make": "Toyota",
+    "model": "Camry",
+    "trim": "XLE",
+    "year": 2004,
+    "carTyped": "2004 Toyota Camry XLE",
+    "title": "Toyota Camry XLE",
+    "miles": 89600,
+    "milesTyped": "89,600",
+    "color": "Blue",
+    "colorListed": true,
+    "paint": "#1f3456",
+    "acquired": 2026,
+    "acquiredText": "2026",
+    "story": "The moonroof is broken",
+    "photo": "",
+    "photoThumb": "",
+    "body": "sedan",
+    "modelKey": "camry",
+    "length": 4.85,
+    "details": {},
+    "photos": [
+      {
+        "large": "assets/photos/yuhan-1.jpg",
+        "small": "assets/photos/small/yuhan-1.jpg"
+      }
+    ],
+    "submitted": "2026-11-24T22:13:16.229Z",
+    "model3d": {
+      "url": "assets/models/yuhan.glb",
+      "credit": {
+        "title": "2004 Toyota Camry",
+        "author": "amirbuilds2000",
+        "license": "SKETCHFAB Standard",
+        "source": "https://sketchfab.com/3d-models/2004-toyota-camry-9fcb9b734beb400c8e378373666f6413"
+      },
+      "turn": 180,
+      "paint": [
+        "rems"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "slug": "raz",
+    "owner": "Raz",
+    "nickname": "",
+    "ownerTyped": "Raz",
+    "make": "Toyota",
+    "model": "Corolla",
+    "trim": "LE",
+    "year": 2013,
+    "carTyped": "2013 Toyota Corolla LE",
+    "title": "Toyota Corolla LE",
+    "miles": 156000,
+    "milesTyped": "156,000",
+    "color": "Gray",
+    "colorListed": true,
+    "paint": "#4b4f55",
+    "acquired": 2026,
+    "acquiredText": "2026",
+    "story": "It's license plate is named after one of my favorite fictional characters (rien from limbus company)",
+    "photo": "https://drive.google.com/open?id=1SJ1buehmJuPrQPK5CfmtgMwaVeNO7Agg",
+    "photoThumb": "https://drive.google.com/thumbnail?id=1SJ1buehmJuPrQPK5CfmtgMwaVeNO7Agg&sz=w800",
+    "body": "sedan",
+    "modelKey": "corolla",
+    "length": 4.6,
+    "details": {
+      "plate": "RIEN"
+    },
+    "photos": [
+      {
+        "large": "assets/photos/raz-1.jpg",
+        "small": "assets/photos/small/raz-1.jpg"
+      }
+    ],
+    "submitted": "2026-11-24T22:15:22.538Z"
+  },
+  {
+    "id": 10,
+    "slug": "angela",
+    "owner": "Angela",
+    "nickname": "",
+    "ownerTyped": "Angela",
+    "make": "Hyundai",
+    "model": "Sonata",
+    "trim": "V6",
+    "year": 2007,
+    "carTyped": "Hyundai Sonata V6 2007",
+    "title": "Hyundai Sonata V6",
+    "miles": 46523,
+    "milesTyped": "46,523",
+    "color": "Blue",
+    "colorListed": true,
+    "paint": "#4f6577",
+    "acquired": 2025,
+    "acquiredText": "2025",
+    "story": "My mother was the one who first bought and drove the car around. She refused to go on the highway and so I was probably the first owner to take this car past 80 mph. (That’s also the reason why the miles is so low)",
+    "photo": "",
+    "photoThumb": "",
+    "body": "sedan",
+    "modelKey": "sonata",
+    "length": 4.8,
+    "details": {},
+    "photos": [
+      {
+        "large": "assets/photos/angela-1.jpg",
+        "small": "assets/photos/small/angela-1.jpg"
+      },
+      {
+        "large": "assets/photos/angela-2.jpg",
+        "small": "assets/photos/small/angela-2.jpg"
+      }
+    ],
+    "submitted": "2026-11-24T22:51:00.996Z"
+  },
+  {
+    "id": 11,
+    "slug": "protocj",
+    "owner": "ProtoCJ",
+    "nickname": "",
+    "ownerTyped": "ProtoCJ",
+    "make": "Chevrolet",
+    "model": "Trax",
+    "trim": "",
+    "year": 2026,
+    "carTyped": "Chevrolet Trax 2026",
+    "title": "Chevrolet Trax",
+    "miles": 3000,
+    "milesTyped": "3,000",
+    "color": "Black",
+    "colorListed": true,
+    "paint": "#1c1f24",
+    "acquired": 2026,
+    "acquiredText": "2026",
+    "story": "Got the most expensive trim (2RS) for no reason with 0 addons (no sun roof, ect) . Dash cam, front and back. Tint 20% all windows.",
+    "photo": "",
+    "photoThumb": "",
+    "body": "suv",
+    "modelKey": "trax",
+    "length": 4.5,
+    "details": {
+      "tint": true
+    },
+    "photos": [],
+    "submitted": "2026-11-24T23:20:24.775Z",
+    "model3d": {
+      "url": "assets/models/protocj.glb"
+    }
+  },
+  {
+    "id": 12,
+    "slug": "daikyi",
+    "owner": "Daikyi",
+    "nickname": "",
+    "ownerTyped": "Daikyi",
+    "make": "Honda",
+    "model": "CR-V",
+    "trim": "",
+    "year": 2014,
+    "carTyped": "Honda CRV 2014",
+    "title": "Honda CR-V",
+    "miles": 34000,
+    "milesTyped": "34,000",
+    "color": "Silver",
+    "colorListed": true,
+    "paint": "#b9bdc1",
+    "acquired": 2018,
+    "acquiredText": "2018",
+    "story": "It has had around 28k miles around June.  So around 1/5th of its mileage has been driven in the past half year, because of a specific destination that I've been going to way more often",
+    "photo": "",
+    "photoThumb": "",
+    "body": "suv",
+    "modelKey": "crv",
+    "length": 4.6,
+    "details": {},
+    "photos": [
+      {
+        "large": "assets/photos/daikyi-1.jpg",
+        "small": "assets/photos/small/daikyi-1.jpg"
+      }
+    ],
+    "submitted": "2026-11-24T23:52:42.968Z",
+    "model3d": {
+      "url": "assets/models/daikyi.glb",
+      "credit": {
+        "title": "Honda CR-V RM1-RM4 (Roblox-based)",
+        "author": "frews1801",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/honda-cr-v-rm1-rm4-roblox-based-9c81d38958014c4c84fa176d9320e433"
+      },
+      "turn": 180
+    }
+  },
+  {
+    "id": 13,
+    "slug": "mako",
+    "owner": "Mako",
+    "nickname": "",
+    "ownerTyped": "Mako",
+    "make": "Ford",
+    "model": "Focus",
+    "trim": "",
+    "year": 2016,
+    "carTyped": "Ford Focus 2016",
+    "title": "Ford Focus",
+    "miles": 110000,
+    "milesTyped": "110,000",
+    "color": "Black",
+    "colorListed": true,
+    "paint": "#1c1f24",
+    "acquired": 2025,
+    "acquiredText": "2025",
+    "story": "Had an old car that i crashed april 18 2025 so i had to get this one, i also spent too much money fixing it because the engine is evil and hates me.",
+    "photo": "https://drive.google.com/open?id=1ScRhFhOt5zKknmCz100_gpx69UDSz8J6",
+    "photoThumb": "https://drive.google.com/thumbnail?id=1ScRhFhOt5zKknmCz100_gpx69UDSz8J6&sz=w800",
+    "body": "sedan",
+    "modelKey": "focus",
+    "length": 4.53,
+    "details": {},
+    "photos": [
+      {
+        "large": "assets/photos/mako-1.jpg",
+        "small": "assets/photos/small/mako-1.jpg"
+      }
+    ],
+    "submitted": "2026-11-24T23:56:32.764Z",
+    "model3d": {
+      "url": "assets/models/mako.glb"
+    }
+  },
+  {
+    "id": 14,
+    "slug": "rosa-catto",
+    "owner": "Rosa",
+    "nickname": "Catto",
+    "ownerTyped": "Rosa (Catto)",
+    "make": "Toyota",
+    "model": "Highlander",
+    "trim": "",
+    "year": 2001,
+    "carTyped": "Toyota Highlander2001",
+    "title": "Toyota Highlander",
+    "miles": 150000,
+    "milesTyped": "150,000",
+    "color": "Silver",
+    "colorListed": true,
+    "paint": "#b9c0c7",
+    "acquired": 2022,
+    "acquiredText": "2022",
+    "story": "Despite having multiple bumps and scratches on my car I’ve never actually hit another car. I’ve only hit walls, trees, fences, rocks, and everything that doesn’t move!",
+    "photo": "",
+    "photoThumb": "",
+    "body": "suv",
+    "modelKey": "highlander",
+    "length": 4.75,
+    "details": {},
+    "photos": [
+      {
+        "large": "assets/photos/rosa-catto-1.jpg",
+        "small": "assets/photos/small/rosa-catto-1.jpg"
+      },
+      {
+        "large": "assets/photos/rosa-catto-2.jpg",
+        "small": "assets/photos/small/rosa-catto-2.jpg"
+      }
+    ],
+    "submitted": "2026-11-25T19:22:46.106Z",
+    "model3d": {
+      "url": "assets/models/rosa-catto.glb"
+    }
+  },
+  {
+    "id": 15,
+    "slug": "floober",
+    "owner": "Floober",
+    "nickname": "",
+    "ownerTyped": "Floober",
+    "make": "Toyota",
+    "model": "Camry",
+    "trim": "",
+    "year": 2026,
+    "carTyped": "Toyota Camry 2026",
+    "title": "Toyota Camry",
+    "miles": 14200,
+    "milesTyped": "14,200",
+    "color": "White",
+    "colorListed": true,
+    "paint": "#eef0f0",
+    "acquired": 2025,
+    "acquiredText": "2025",
+    "story": "i got it on the day of the laufey concert in dc :D im a very big laufey fan if u couldn’t tell but the plate happens to also be LAUV3R",
+    "photo": "https://drive.google.com/open?id=1TYoo3IE_kxSLbfoBaOTYsz4uPUG-ziiu",
+    "photoThumb": "https://drive.google.com/thumbnail?id=1TYoo3IE_kxSLbfoBaOTYsz4uPUG-ziiu&sz=w800",
+    "body": "sedan",
+    "modelKey": "camry",
+    "length": 4.85,
+    "details": {
+      "plate": "LAUV3R"
+    },
+    "photos": [
+      {
+        "large": "assets/photos/floober-1.jpg",
+        "small": "assets/photos/small/floober-1.jpg"
+      }
+    ],
+    "submitted": "2026-11-28T06:28:49.801Z",
+    "model3d": {
+      "url": "assets/models/floober.glb",
+      "credit": {
+        "title": "2025 Toyota Camry (XV80) Hybrid",
+        "author": "Ddiaz Design",
+        "license": "CC-BY-NC-SA-4.0",
+        "source": "https://sketchfab.com/3d-models/2025-toyota-camry-xv80-hybrid-53f8cbf2483940fba956f4e740a3a4ae"
+      }
+    }
+  },
+  {
+    "id": 16,
+    "slug": "tictacto",
+    "owner": "tictacto",
+    "nickname": "",
+    "ownerTyped": "tictacto",
+    "make": "Scion",
+    "model": "iA",
+    "trim": "",
+    "year": 2016,
+    "carTyped": "2016 Scion IA",
+    "title": "Scion iA",
+    "miles": 105600,
+    "milesTyped": "105,600",
+    "color": "White",
+    "colorListed": true,
+    "paint": "#eef1f3",
+    "acquired": 2021,
+    "acquiredText": "2021",
+    "story": "got rear ended once, and is somehow not noticeable among the several other scratches on my car",
+    "photo": "",
+    "photoThumb": "",
+    "body": "sedan",
+    "modelKey": "ia",
+    "length": 4.35,
+    "details": {},
+    "photos": [
+      {
+        "large": "assets/photos/tictacto-1.jpg",
+        "small": "assets/photos/small/tictacto-1.jpg"
+      },
+      {
+        "large": "assets/photos/tictacto-2.jpg",
+        "small": "assets/photos/small/tictacto-2.jpg"
+      }
+    ],
+    "submitted": "2026-12-01T18:34:18.104Z",
+    "model3d": {
+      "url": "assets/models/tictacto.glb"
+    }
+  },
+  {
+    "id": 17,
+    "slug": "wendell",
+    "owner": "Wendell",
+    "nickname": "",
+    "ownerTyped": "Wendell",
+    "make": "Chevrolet",
+    "model": "Silverado",
+    "trim": "1500",
+    "year": 2021,
+    "carTyped": "2021 Chevrolet Silverado 1500",
+    "title": "Chevrolet Silverado 1500",
+    "miles": 95572,
+    "milesTyped": "95,572",
+    "color": "Gray",
+    "colorListed": true,
+    "paint": "#3c3f44",
+    "acquired": 2023,
+    "acquiredText": "2023",
+    "story": "Longest trip I’ve had with this truck is driving down to Florida for a little family vacation. Other than that and NY nothing else that notable since this is the vehicle I use for mainly work. This is also my first ever vehicle so it took a bit to get used to the size of it.",
+    "photo": "https://drive.google.com/open?id=1DwjdvTpv27SQQat_gCq5Jbpj-0318_WJ",
+    "photoThumb": "https://drive.google.com/thumbnail?id=1DwjdvTpv27SQQat_gCq5Jbpj-0318_WJ&sz=w800",
+    "body": "truck",
+    "modelKey": "silverado",
+    "length": 5.8,
+    "details": {},
+    "photos": [
+      {
+        "large": "assets/photos/wendell-1.jpg",
+        "small": "assets/photos/small/wendell-1.jpg"
+      }
+    ],
+    "submitted": "2026-12-02T17:27:09.228Z"
+  },
+  {
+    "id": 18,
+    "slug": "jackson-burger",
+    "owner": "Jackson",
+    "nickname": "Burger",
+    "ownerTyped": "Jackson/Burger",
+    "make": "Honda",
+    "model": "Civic",
+    "trim": "",
+    "year": 2018,
+    "carTyped": "Honda Civic 2018",
+    "title": "Honda Civic",
+    "miles": 104000,
+    "milesTyped": "104,000",
+    "color": "White",
+    "colorListed": true,
+    "paint": "#eef1f3",
+    "acquired": 2023,
+    "acquiredText": "2023",
+    "story": "i have a hachiware thats been sitting on my dash covering my temps for like 2 years now and it hasnt and wont ever get moved",
+    "photo": "",
+    "photoThumb": "",
+    "body": "sedan",
+    "modelKey": "civic",
+    "length": 4.6,
+    "details": {},
+    "photos": [],
+    "submitted": "2026-12-02T17:27:23.992Z",
+    "model3d": {
+      "url": "assets/models/jackson-burger.glb",
+      "credit": {
+        "title": "Honda civic",
+        "author": "Aldios",
+        "license": "CC-BY-4.0",
+        "source": "https://sketchfab.com/3d-models/honda-civic-ff844e296f214e709c0d0691d031c68b"
+      },
+      "turn": 180,
+      "paint": [
+        "main_material"
+      ]
+    }
+  }
+]

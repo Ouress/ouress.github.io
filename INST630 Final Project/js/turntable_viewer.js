@@ -3,8 +3,6 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
-import { buildCar, disposeCar, addShadow } from './car_model.js';
-import { pickSpec } from './vehicle_specs.js';
 
 const DRACO_PATH = 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/libs/draco/gltf/';
 
@@ -99,28 +97,64 @@ async function loadCarModel(car, length) {
   return fitModel(original, car, length, car.model3d);
 }
 
-async function placeCar(car, spinner, isCurrent = () => true) {
-  if (car.model3d) {
-    try {
-      const model = await loadCarModel(car, pickSpec(car).length);
-      if (!isCurrent()) {
-        disposeCar(model);
-        return null;
-      }
-      const size = new THREE.Box3().setFromObject(model).getSize(new THREE.Vector3());
-      addShadow(model, size.x, size.z);
-      spinner.add(model);
-      return model;
-    } catch (error) {
-      console.warn(`Couldn't load ${car.model3d.url}, using the built model`, error);
-    }
+let shadowParts = null;
+
+function addShadow(group, length, width) {
+  if (!shadowParts) {
+    const canvas = document.createElement('canvas');
+    canvas.width = 128;
+    canvas.height = 128;
+    const context = canvas.getContext('2d');
+    const gradient = context.createRadialGradient(64, 64, 8, 64, 64, 64);
+    gradient.addColorStop(0, 'rgba(0, 0, 0, 0.6)');
+    gradient.addColorStop(1, 'rgba(0, 0, 0, 0)');
+    context.fillStyle = gradient;
+    context.fillRect(0, 0, 128, 128);
+    shadowParts = {
+      geometry: new THREE.PlaneGeometry(1, 1).rotateX(-Math.PI / 2),
+      material: new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(canvas), transparent: true, depthWrite: false })
+    };
   }
-  if (!isCurrent()) {
+  const shadow = new THREE.Mesh(shadowParts.geometry, shadowParts.material);
+  shadow.scale.set(length * 1.2, 1, width * 1.5);
+  shadow.position.y = 0.012;
+  shadow.renderOrder = -1;
+  shadow.userData.shared = true;
+  group.add(shadow);
+}
+
+function disposeCar(group) {
+  group.traverse((mesh) => {
+    if (!mesh.isMesh || mesh.userData.shared) {
+      return;
+    }
+    const materials = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
+    materials.forEach((material) => {
+      if (material.userData.ownedByCar) {
+        material.dispose();
+      }
+    });
+  });
+}
+
+async function placeCar(car, spinner, isCurrent = () => true) {
+  if (!car.model3d) {
     return null;
   }
-  const built = buildCar(car);
-  spinner.add(built);
-  return built;
+  try {
+    const model = await loadCarModel(car, car.model3d.length);
+    if (!isCurrent()) {
+      disposeCar(model);
+      return null;
+    }
+    const size = new THREE.Box3().setFromObject(model).getSize(new THREE.Vector3());
+    addShadow(model, size.x, size.z);
+    spinner.add(model);
+    return model;
+  } catch (error) {
+    console.warn(`Couldn't load ${car.model3d.url}`, error);
+    return null;
+  }
 }
 
 let turntableParts = null;

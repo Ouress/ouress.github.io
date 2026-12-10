@@ -3,12 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cards | Show Off Your Cars</title>
-    <meta name="description" content="Every car from the Show Off Your Cars survey, one card at a time.">
+    <title>Cards | Story-Driven</title>
+    <meta name="description" content="Flip through everyone's cars one at a time, with their pictures, stats, and a 3D model for some of them.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
 
     <script type="importmap">
         {
@@ -21,13 +22,14 @@
 </head>
 <body id="top">
     <header class="site-header">
-        <a class="brand" href="index.html">Show Off Your Cars</a>
+        <a class="brand" href="index.html">Story-Driven</a>
         <nav class="site-nav" aria-label="Main">
             <a href="index.html">Home</a>
             <details class="nav-menu">
                 <summary>Cars</summary>
                 <ul class="nav-menu-list" data-car-menu></ul>
             </details>
+            <a href="about.html">About</a>
         </nav>
     </header>
 
@@ -36,13 +38,8 @@
     </main>
 
     <footer class="site-footer">
-        <p class="footer-links">
-            <a href="index.html">Home</a>
-            <a href="cards.html">All cars</a>
-        </p>
-        <p class="footer-title">Show Off Your Cars</p>
         <p class="footer-end"><a href="#top">Back to top ↑</a></p>
     </footer>
-    <script type="module" src="./js/cards.js"></script>
+    <script type="module" src="./js/main.js"></script>
 </body>
 </html>

@@ -15,7 +15,7 @@
     "milesTyped": "230,000",
     "color": "Blue",
     "colorListed": true,
-    "paint": "#2f6fb8",
+    "paint": "#505c72",
     "acquired": 2021,
     "acquiredText": "2021",
     "story": "The front right wheel is a completely different make and model because I popped my tire listening to 廃墟にいますキャンペーン and I've never been the same it was very scary. I even broke my wrench thing trying to take the wheel off so I had to call a specialist.",
@@ -24,9 +24,7 @@
     "body": "sedan",
     "modelKey": "focus",
     "length": 4.53,
-    "details": {
-      "oddWheel": true
-    },
+    "details": {},
     "photos": [
       {
         "large": "assets/photos/avery-1.jpg",
@@ -39,7 +37,8 @@
     ],
     "submitted": "2026-11-24T19:04:57.208Z",
     "model3d": {
-      "url": "assets/models/avery.glb"
+      "url": "assets/models/avery.glb",
+      "length": 4.534
     }
   },
   {
@@ -68,10 +67,16 @@
     "modelKey": "corolla",
     "length": 4.6,
     "details": {},
-    "photos": [],
+    "photos": [
+      {
+        "large": "assets/photos/cyan-1.jpg",
+        "small": "assets/photos/small/cyan-1.jpg"
+      }
+    ],
     "submitted": "2026-11-24T19:28:32.669Z",
     "model3d": {
-      "url": "assets/models/cyan.glb"
+      "url": "assets/models/cyan.glb",
+      "length": 4.64
     }
   },
   {
@@ -100,9 +105,7 @@
     "modelKey": "miata",
     "length": 3.9,
     "details": {
-      "blackRoof": true,
       "redCalipers": true,
-      "lowered": 0.025,
       "wheel": {
         "color": "black",
         "style": "multi",
@@ -125,7 +128,8 @@
     ],
     "submitted": "2026-11-24T19:35:02.369Z",
     "model3d": {
-      "url": "assets/models/michael-saturday.glb"
+      "url": "assets/models/michael-saturday.glb",
+      "length": 3.915
     }
   },
   {
@@ -154,10 +158,24 @@
     "modelKey": "crv",
     "length": 4.6,
     "details": {},
-    "photos": [],
+    "photos": [
+      {
+        "large": "assets/photos/cxiu-1.jpg",
+        "small": "assets/photos/small/cxiu-1.jpg"
+      },
+      {
+        "large": "assets/photos/cxiu-2.jpg",
+        "small": "assets/photos/small/cxiu-2.jpg"
+      },
+      {
+        "large": "assets/photos/cxiu-3.jpg",
+        "small": "assets/photos/small/cxiu-3.jpg"
+      }
+    ],
     "submitted": "2026-11-24T20:00:44.928Z",
     "model3d": {
       "url": "assets/models/cxiu.glb",
+      "length": 4.586,
       "credit": {
         "title": "2022 Honda CR-V",
         "author": "tonielpro520",
@@ -225,11 +243,24 @@
       {
         "large": "assets/photos/lucas-1.jpg",
         "small": "assets/photos/small/lucas-1.jpg"
+      },
+      {
+        "large": "assets/photos/lucas-2.jpg",
+        "small": "assets/photos/small/lucas-2.jpg"
+      },
+      {
+        "large": "assets/photos/lucas-3.jpg",
+        "small": "assets/photos/small/lucas-3.jpg"
+      },
+      {
+        "large": "assets/photos/lucas-4.jpg",
+        "small": "assets/photos/small/lucas-4.jpg"
       }
     ],
     "submitted": "2026-11-24T20:34:39.506Z",
     "model3d": {
       "url": "assets/models/lucas.glb",
+      "length": 4.675,
       "credit": {
         "title": "2024 Hyundai Elantra (inaccurate)",
         "author": "Ddiaz Design",
@@ -273,6 +304,7 @@
     "submitted": "2026-11-24T21:48:46.903Z",
     "model3d": {
       "url": "assets/models/kibb.glb",
+      "length": 4.783,
       "credit": {
         "title": "2021 Infiniti Q50 3.0t Luxe (inaccurate)",
         "author": "Ddiaz Design",
@@ -311,11 +343,16 @@
       {
         "large": "assets/photos/yuhan-1.jpg",
         "small": "assets/photos/small/yuhan-1.jpg"
+      },
+      {
+        "large": "assets/photos/yuhan-2.jpg",
+        "small": "assets/photos/small/yuhan-2.jpg"
       }
     ],
     "submitted": "2026-11-24T22:13:16.229Z",
     "model3d": {
       "url": "assets/models/yuhan.glb",
+      "length": 4.805,
       "credit": {
         "title": "2004 Toyota Camry",
         "author": "amirbuilds2000",
@@ -353,9 +390,7 @@
     "body": "sedan",
     "modelKey": "corolla",
     "length": 4.6,
-    "details": {
-      "plate": "RIEN"
-    },
+    "details": {},
     "photos": [
       {
         "large": "assets/photos/raz-1.jpg",
@@ -427,13 +462,17 @@
     "body": "suv",
     "modelKey": "trax",
     "length": 4.5,
-    "details": {
-      "tint": true
-    },
-    "photos": [],
+    "details": {},
+    "photos": [
+      {
+        "large": "assets/photos/protocj-1.jpg",
+        "small": "assets/photos/small/protocj-1.jpg"
+      }
+    ],
     "submitted": "2026-11-24T23:20:24.775Z",
     "model3d": {
-      "url": "assets/models/protocj.glb"
+      "url": "assets/models/protocj.glb",
+      "length": 4.54
     }
   },
   {
@@ -471,6 +510,7 @@
     "submitted": "2026-11-24T23:52:42.968Z",
     "model3d": {
       "url": "assets/models/daikyi.glb",
+      "length": 4.55,
       "credit": {
         "title": "Honda CR-V RM1-RM4 (Roblox-based)",
         "author": "frews1801",
@@ -514,7 +554,8 @@
     ],
     "submitted": "2026-11-24T23:56:32.764Z",
     "model3d": {
-      "url": "assets/models/mako.glb"
+      "url": "assets/models/mako.glb",
+      "length": 4.534
     }
   },
   {
@@ -555,7 +596,8 @@
     ],
     "submitted": "2026-11-25T19:22:46.106Z",
     "model3d": {
-      "url": "assets/models/rosa-catto.glb"
+      "url": "assets/models/rosa-catto.glb",
+      "length": 4.69
     }
   },
   {
@@ -583,9 +625,7 @@
     "body": "sedan",
     "modelKey": "camry",
     "length": 4.85,
-    "details": {
-      "plate": "LAUV3R"
-    },
+    "details": {},
     "photos": [
       {
         "large": "assets/photos/floober-1.jpg",
@@ -595,6 +635,7 @@
     "submitted": "2026-11-28T06:28:49.801Z",
     "model3d": {
       "url": "assets/models/floober.glb",
+      "length": 4.92,
       "credit": {
         "title": "2025 Toyota Camry (XV80) Hybrid",
         "author": "Ddiaz Design",
@@ -639,10 +680,7 @@
         "small": "assets/photos/small/tictacto-2.jpg"
       }
     ],
-    "submitted": "2026-12-01T18:34:18.104Z",
-    "model3d": {
-      "url": "assets/models/tictacto.glb"
-    }
+    "submitted": "2026-12-01T18:34:18.104Z"
   },
   {
     "id": 17,
@@ -704,10 +742,16 @@
     "modelKey": "civic",
     "length": 4.6,
     "details": {},
-    "photos": [],
+    "photos": [
+      {
+        "large": "assets/photos/jackson-burger-1.jpg",
+        "small": "assets/photos/small/jackson-burger-1.jpg"
+      }
+    ],
     "submitted": "2026-12-02T17:27:23.992Z",
     "model3d": {
       "url": "assets/models/jackson-burger.glb",
+      "length": 4.63,
       "credit": {
         "title": "Honda civic",
         "author": "Aldios",

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cards | Show Off Your Cars</title>
+    <meta name="description" content="Every car from the Show Off Your Cars survey, one card at a time.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+<body id="top">
+    <header class="site-header">
+        <a class="brand" href="index.html">Show Off Your Cars</a>
+        <nav class="site-nav" aria-label="Main">
+            <a href="index.html">Home</a>
+            <details class="nav-menu">
+                <summary>Cars</summary>
+                <ul class="nav-menu-list" data-car-menu></ul>
+            </details>
+        </nav>
+    </header>
+
+    <main class="page card-view" id="card-view">
+        <div class="loading">Loading cars...</div>
+    </main>
+
+    <footer class="site-footer">
+        <p class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="cards.html">All cars</a>
+        </p>
+        <p class="footer-title">Show Off Your Cars</p>
+        <p class="footer-end"><a href="#top">Back to top ↑</a></p>
+    </footer>
+    <script type="module" src="./js/cards.js"></script>
+</body>
+</html>

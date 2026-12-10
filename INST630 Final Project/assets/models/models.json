@@ -1,0 +1,5 @@
+{
+  "jackson-burger.glb": { "turn": 180, "paint": ["main_material"] },
+  "yuhan.glb": { "turn": 180, "paint": ["rems"] },
+  "daikyi.glb": { "turn": 180 }
+}

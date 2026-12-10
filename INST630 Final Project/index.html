@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show Off Your Cars</title>
+    <meta name="description" content="Every car from the Show Off Your Cars survey, with photos, stats and the stories behind them.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <header class="site-header">
+        <a class="brand" href="index.html">Show Off Your Cars</a>
+        <nav class="site-nav" aria-label="Main">
+            <a href="index.html" aria-current="page">Home</a>
+            <details class="nav-menu">
+                <summary>Cars</summary>
+                <ul class="nav-menu-list" data-car-menu></ul>
+            </details>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img class="hero-image" src="assets/photos/michael-saturday-2.jpg" alt="">
+            <div class="hero-content">
+                <h1 class="hero-title">Show Off Your Cars</h1>
+                <p class="hero-text">Sample text.</p>
+                <a class="button" href="cards.html">Browse the cars</a>
+            </div>
+        </section>
+
+        <section class="marquee" aria-label="Car photos">
+            <div class="marquee-track" id="marquee-track"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="cards.html">All cars</a>
+        </p>
+        <p class="footer-title">Show Off Your Cars</p>
+        <p class="footer-end"><a href="#top">Back to top ↑</a></p>
+    </footer>
+    <script type="module" src="./js/home.js"></script>
+</body>
+</html>
